@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeFlow - Smart Invite Network</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Landing Page -->
+            <section id="home" class="page active">
+                <div class="hero-section">
+                    <div class="hero-card">
+                        <div class="card-icon">📹</div>
+                        <h1 class="card-title">Sora For All</h1>
+                        <p class="card-subtitle">Get your invite code!</p>
+                        
+                        <div class="invites-badge">
+                            <span class="badge-icon">👥</span>
+                            <span class="badge-text">Available invite codes: <span id="invitesCount">0</span></span>
+                        </div>
+                        
+                        <div class="card-buttons">
+                            <button id="getCodeBtn" class="primary-button">
+                                <span class="button-icon">📧</span>
+                                Click to get your invite code
+                            </button>
+                            <button id="donateBtn" class="secondary-button">
+                                <span class="button-icon">❤️</span>
+                                Donate a code
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="users-online">
+                        Users online: <span id="usersOnline">1057</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rules Page -->
+            <section id="rules-page" class="page">
+                <div class="hero-section">
+                    <div class="hero-card">
+                        <h2 class="rules-title">🔑 Rules to get code:</h2>
+                        
+                        <div class="rules-list">
+                            <div class="rule-box">
+                                <span class="rule-badge">1</span>
+                                <p class="rule-text">Promise you won't share the code I give you</p>
+                            </div>
+                            
+                            <div class="rule-box">
+                                <span class="rule-badge">2</span>
+                                <p class="rule-text">Share me back your code once you get in (Instructions after logged in)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="card-buttons">
+                            <button id="dealBtn" class="deal-button">
+                                <span class="button-icon">🤝</span>
+                                Deal?
+                            </button>
+                            <button id="backBtn" class="back-button">
+                                <span class="button-icon">←</span>
+                                Back
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="users-online">
+                        Users online: <span id="usersOnline2">1041</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Page -->
+            <section id="dashboard" class="page">
+                <div class="dashboard-container">
+                    <h2 class="page-title">Code Flow Dashboard</h2>
+                    <div class="dashboard-content">
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <h3>Active Codes</h3>
+                                <span class="stat-value" id="activeCodesCount">0</span>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Total Donations</h3>
+                                <span class="stat-value" id="totalDonations">0</span>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Success Rate</h3>
+                                <span class="stat-value" id="successRate">0%</span>
+                            </div>
+                            <div class="stat-card">
+                                <h3>Trust Level</h3>
+                                <span class="stat-value" id="trustLevel">0</span>
+                            </div>
+                        </div>
+                        <div class="flow-visualization">
+                            <h3>AI Flow Engine</h3>
+                            <div class="flow-map">
+                                <div class="flow-node">Input</div>
+                                <div class="flow-node active">Processing</div>
+                                <div class="flow-node">Distribution</div>
+                                <div class="flow-node">Output</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Donate Page -->
+            <section id="donate" class="page">
+                <div class="donate-container">
+                    <h2 class="page-title">Donate Code</h2>
+                    <div class="donate-content">
+                        <p class="donate-description">
+                            Help the network grow by donating your invite code. Our AI will validate and distribute it efficiently.
+                        </p>
+                        <form id="donateForm" class="donate-form">
+                            <div class="form-group">
+                                <label for="inviteCode">Invite Code</label>
+                                <input type="text" id="inviteCode" name="inviteCode" placeholder="Enter your invite code" required>
+                            </div>
+                            <button type="submit" class="submit-button">Donate Code</button>
+                        </form>
+                        <div id="donateResult" class="donate-result"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rules Page -->
+            <section id="rules" class="page">
+                <div class="rules-container">
+                    <h2 class="page-title">Community Rules</h2>
+                    <div class="rules-content">
+                        <div class="rule-item">
+                            <span class="rule-number">1</span>
+                            <p>Don't resell codes. Share them freely to help others.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">2</span>
+                            <p>Share back your code when you get access to maintain the flow.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">3</span>
+                            <p>Respect the 4-use limit per code to ensure fairness.</p>
+                        </div>
+                        <div class="rule-item">
+                            <span class="rule-number">4</span>
+                            <p>Be patient - our AI distributes codes optimally for everyone.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
